@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090b12">
+<title>brawlstarsfan</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#141d2e;--line:#2b3a52;--muted:#aab5c8;--txt:#f7f8fc;--red:#ff4965;--cyan:#59e2df}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#43204455,transparent 35%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}.wrap{max-width:1050px;margin:auto;padding:16px}.top{display:flex;justify-content:space-between;align-items:center;padding:10px 0 18px;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:950;font-size:20px;letter-spacing:-.7px}.brand span{color:var(--red)}.tag{font-size:10px;color:#75efb4;border:1px solid #75efb455;border-radius:20px;padding:7px 10px}.hero{padding:35px 0 22px}.eyebrow{color:var(--cyan);font-size:10px;font-weight:900;letter-spacing:2px}.hero h1{font-size:clamp(38px,8vw,64px);line-height:.98;letter-spacing:-2px;margin:12px 0}.hero h1 span{color:var(--red)}.hero p,.muted{color:var(--muted);line-height:1.55}.tabs{display:flex;gap:8px;overflow-x:auto;padding:5px 0 16px}.tab,.btn{display:inline-block;text-decoration:none;border:1px solid var(--line);border-radius:11px;padding:11px 14px;background:#172236;color:var(--txt);font-weight:800;white-space:nowrap}.tab.active{border-color:var(--red);background:#ff49651c}.btn{background:linear-gradient(110deg,#ff4965,#d52d87);border:0}.btn.secondary{background:#202d43;border:1px solid #40516d}.btn.full{width:100%;margin-top:8px}.page{display:none}.page.active{display:block}.page:target{display:block}body:has(.page:target) #home{display:none}.heading{margin:12px 0 16px}.heading h2{margin:0;font-size:24px}.heading p{margin:5px 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#172236,#101725);border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:12px}.card h3{margin:8px 0}.small{font-size:12px;color:var(--muted);line-height:1.55}.field{display:flex;flex-direction:column;gap:7px;margin:12px 0}.field label{font-size:11px;font-weight:800;color:#d0d8e6}.input,select{width:100%;min-height:44px;background:#0b111c;color:var(--txt);border:1px solid #40516d;border-radius:10px;padding:10px;outline:none}.input:focus,select:focus{border-color:var(--cyan)}.brawlerGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.brawler{background:#111b2b;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--txt);text-align:left;min-width:0}.brawler b{display:block}.brawler small{color:var(--muted)}.result{margin-top:13px;padding:15px;border:1px solid var(--line);border-radius:13px;background:#0b111c;min-height:55px;overflow-wrap:anywhere}.result h3{margin:0 0 10px}.pill{display:inline-block;padding:5px 9px;margin:3px;border:1px solid #43536e;border-radius:20px;background:#19263a;font-size:12px}.pill.red{color:#ff9aaa;border-color:#ff496566}.note{margin-top:12px;padding:11px;border-left:3px solid #ffd166;background:#ffd16612;color:#e8d8ae;font-size:12px;line-height:1.5}.footer{text-align:center;border-top:1px solid var(--line);margin-top:28px;padding:18px;color:#77849b;font-size:10px}
+@media(max-width:650px){.wrap{padding:13px}.grid{grid-template-columns:1fr}.brawlerGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:25px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">BRAWL<span>STARS</span>FAN</div><div class="tag">PLAYER HUB</div></header>
+<section class="hero"><div class="eyebrow">THE COMMUNITY PLAYER TOOLKIT</div><h1>PLAY SMART.<br><span>CLIMB HIGHER.</span></h1><p>Prepara le build, valuta il draft Ranked e migliora le tue partite.</p></section>
+<nav class="tabs" aria-label="Navigazione">
+<a class="tab active" href="#home" data-page="home">⌂ Home</a>
+<a class="tab" href="#builds" data-page="builds">⚡ Brawler Builds</a>
+<a class="tab" href="#ranked" data-page="ranked">🏆 Ranked Coach</a>
+<a class="tab" href="#guide" data-page="guide">📊 Player Guide</a>
+</nav>
+<section id="home" class="page active">
+<div class="heading"><h2>PLAYER TOOLS</h2><p>Scegli uno strumento.</p></div>
+<div class="grid">
+<article class="card"><div class="eyebrow">01 / LOADOUT</div><h3>⚡ Brawler Builds</h3><p class="small">Cerca un Brawler e consulta gadget, Star Power, Gear e consigli.</p><a class="btn full" href="#builds" data-go="builds">APRI BUILDS →</a></article>
+<article class="card"><div class="eyebrow">02 / DRAFT</div><h3>🏆 Ranked Coach</h3><p class="small">Inserisci mappa e pick avversari per ottenere suggerimenti.</p><a class="btn full" href="#ranked" data-go="ranked">APRI RANKED COACH →</a></article>
+<article class="card"><div class="eyebrow">03 / IMPROVE</div><h3>📊 Player Guide</h3><p class="small">Promemoria su posizionamento, obiettivi e gioco di squadra.</p><a class="btn full secondary" href="#guide" data-go="guide">APRI GUIDE →</a></article>
+<article class="card"><h3>Benvenuto su brawlstarsfan</h3><p class="small">Progetto fan-made non affiliato a Supercell. I dati e i consigli sono dimostrativi, non statistiche live.</p></article>
+</div></section>
+<section id="builds" class="page">
+<div class="heading"><h2>⚡ BRAWLER BUILDS</h2><p>Scrivi il nome o seleziona un Brawler.</p></div>
+<div class="card"><div class="field"><label for="buildSearch">CERCA BRAWLER</label><input id="buildSearch" class="input" type="search" placeholder="Es. Shelly, Colt, Spike..." autocomplete="off"></div><div id="brawlerList" class="brawlerGrid"></div><div id="buildResult" class="result" aria-live="polite">Seleziona un Brawler per vedere la build.</div></div>
+<div class="note">Le build sono suggerimenti dimostrativi: nomi e disponibilità possono cambiare con gli aggiornamenti del gioco.</div>
+</section>
+<section id="ranked" class="page">
+<div class="heading"><h2>🏆 RANKED COACH</h2><p>Inserisci la mappa e i Brawler scelti dagli avversari.</p></div>
+<div class="card">
+<div class="field"><label for="mapSelect">MAPPA</label><select id="mapSelect"></select></div>
+<div class="grid">
+<div class="field"><label for="enemy1">AVVERSARIO 1</label><select class="enemySelect" id="enemy1"></select></div>
+<div class="field"><label for="enemy2">AVVERSARIO 2</label><select class="enemySelect" id="enemy2"></select></div>
+<div class="field"><label for="enemy3">AVVERSARIO 3</label><select class="enemySelect" id="enemy3"></select></div>
+<div class="field"><label for="yourRole">COSA TI SERVE?</label><select id="yourRole"><option value="balanced">Scelta versatile</option><option value="range">Gittata e controllo</option><option value="close">Pressione ravvicinata</option><option value="support">Supporto e utilità</option></select></div>
+</div>
+<button id="analyzeBtn" class="btn full" type="button">ANALIZZA IL DRAFT</button>
+<div id="rankedResult" class="result" aria-live="polite">I risultati appariranno qui.</div>
+</div><div class="note">Il coach usa regole semplici basate sui ruoli: non legge il draft live e non dispone di statistiche ufficiali aggiornate. Valuta sempre anche modalità e composizione della tua squadra.</div>
+</section>
+<section id="guide" class="page">
+<div class="heading"><h2>📊 PLAYER GUIDE</h2><p>Abitudini utili da ricordare in partita.</p></div>
+<div class="grid">
+<article class="card"><h3>🎯 Controlla la mappa</h3><p class="small">Osserva corsie, muri, cespugli e zone aperte prima di scegliere.</p></article>
+<article class="card"><h3>🤝 Gioca con la squadra</h3><p class="small">Evita di lasciare una corsia scoperta e coordina gli ingaggi.</p></article>
+<article class="card"><h3>⚡ Gestisci le abilità</h3><p class="small">Usa gadget e Super per conquistare spazio o difendere l'obiettivo.</p></article>
+<article class="card"><h3>🧠 Adatta il piano</h3><p class="small">Cambia posizione e priorità se gli avversari modificano strategia.</p></article>
+</div></section>
+<footer class="footer">BRAWLSTARSFAN · FAN-MADE PROJECT · NOT AFFILIATED WITH SUPERCELL</footer>
+</div>
+<script>
+"use strict";
+const brawlers=[
+["Shelly","Danni ravvicinati","Fast Forward","Shell Shock","Damage, Speed","Cerca copertura per avvicinarti e conserva la Super per un ingaggio."],
+["Colt","Danni a distanza","Speedloader","Slick Boots","Reload, Damage","Sfrutta le linee di tiro e mira anticipando il movimento."],
+["Nita","Controllo","Bear Paws","Hyper Bear","Damage, Gadget Charge","Usa l'orso per dividere l'attenzione e contestare gli obiettivi."],
+["Bull","Tank","T-Bone Injector","Berserker","Damage, Health","Avvicinati usando muri e cespugli; evita le corsie aperte."],
+["Brock","Gittata","Rocket Laces","More Rockets","Damage, Reload","Controlla gli spazi aperti e nega zone con gli attacchi."],
+["Poco","Supporto","Tuning Fork","Da Capo!","Gadget Charge, Health","Resta vicino agli alleati e cura prima di perdere pressione."],
+["El Primo","Tank","Suplex Supplement","Meteor Rush","Damage, Speed","Scegli un bersaglio isolato prima di usare la Super."],
+["Rico","Rimbalzi","Bouncy Castle","Super Bouncy","Damage, Reload","Sfrutta pareti e angoli per colpire senza esporti."],
+["Darryl","Tank / ingaggio","Recoiling Rotator","Steel Hoops","Damage, Shield","Scegli ingaggi con una via d'uscita."],
+["Penny","Controllo","Trusty Spyglass","Master Blaster","Damage, Gadget Charge","Piazza la torretta dove costringe i nemici a spostarsi."],
+["Carl","Danni / mobilità","Heat Ejector","Power Throw","Damage, Shield","Usa la traiettoria del piccone per colpire dietro gli ostacoli."],
+["Jacky","Tank","Pneumatic Booster","Hardy Hard Hat","Speed, Damage","Sfrutta coperture e cespugli per entrare nella distanza utile."],
+["Bo","Controllo","Tripwire","Snare a Bear","Damage, Vision","Usa le mine per controllare i passaggi."],
+["Emz","Controllo area","Friendzoner","Bad Karma","Damage, Health","Mantieni la distanza corretta per massimizzare il danno."],
+["Stu","Mobilità","Speed Zone","Gaso-Heal","Damage, Shield","Usa gli scatti per cambiare angolo."],
+["Max","Supporto / velocità","Phase Shifter","Run n Gun","Damage, Shield","Attiva la Super per creare un'apertura alla squadra."],
+["Gene","Supporto","Lamp Blowout","Magic Puffs","Vision, Gadget Charge","Usa il pull quando la squadra può seguirti."],
+["Sandy","Controllo","Sweet Dreams","Rude Sands","Damage, Speed","Coordina la Super con gli alleati prima di avanzare."],
+["Leon","Assassino","Lollipop Drop","Invisiheal","Damage, Speed","Scegli bersagli isolati e considera la loro via di fuga."],
+["Crow","Pressione","Slowing Toxin","Extra Toxic","Damage, Shield","Mantieni pressione e impedisci ai nemici di recuperare."],
+["Spike","Controllo / danni","Life Plant","Curveball","Damage, Shield","Usa la Super per rallentare gli ingressi."],
+["Tara","Controllo","Support from Beyond","Black Portal","Damage, Gadget Charge","Aspetta che più avversari siano vicini prima della Super."],
+["Piper","Gittata","Auto Aimer","Ambush","Damage, Shield","Mantieni distanza e usa gli ostacoli per proteggerti."],
+["Belle","Gittata / supporto","Nest Egg","Positive Feedback","Damage, Shield","Marca il bersaglio più pericoloso."],
+["Gus","Supporto","Kooky Popper","Spirit Animal","Damage, Shield","Usa lo scudo su chi sta per ingaggiare."],
+["Surge","Danni / potenziamento","Power Surge","Serve Ice Cold","Damage, Shield","Gioca con prudenza finché non hai i potenziamenti."],
+["Fang","Assassino","Corn-Fu","Fresh Kicks","Damage, Shield","Aspetta che i nemici usino le difese prima di entrare."],
+["Maisie","Controllo","Disengage!","Tremors","Damage, Shield","Conserva la Super anche per difenderti."],
+["Charlie","Controllo","Spiders","Digestive","Damage, Shield","Usa il controllo per interrompere un push avversario."]
+];
+const maps=["Open Business","Shooting Star","Double Swoosh","Ring of Fire","Hard Rock Mine","Canal Grande","Belle's Rock","Dueling Beetles","Hideout","Gem Fort"];
+const $=id=>document.getElementById(id);
+function showPage(id){
+ document.querySelectorAll(".page").forEach(el=>el.classList.toggle("active",el.id===id));
+ document.querySelectorAll(".tab").forEach(el=>el.classList.toggle("active",el.dataset.page===id));
+ window.scrollTo(0,0);
+}
+document.querySelectorAll("[data-page]").forEach(btn=>btn.addEventListener("click",()=>showPage(btn.dataset.page)));
+document.querySelectorAll("[data-go]").forEach(btn=>btn.addEventListener("click",()=>showPage(btn.dataset.go)));
+function showBuild(name){
+ const b=brawlers.find(x=>x[0]===name);if(!b)return;
+ const [n,role,gadget,star,gears,tip]=b;
+ $("buildResult").replaceChildren();
+ const title=document.createElement("h3");title.textContent="⭐ "+n; $("buildResult").append(title);
+ [["Ruolo",role],["Gadget",gadget],["Star Power",star],["Gear",gears],["Consiglio",tip]].forEach(([label,value])=>{
+  const p=document.createElement("p");const strong=document.createElement("b");strong.textContent=label+": ";p.append(strong,document.createTextNode(value));$("buildResult").append(p);
+ });
+ const copy=document.createElement("button");copy.type="button";copy.className="btn secondary";copy.textContent="COPIA BUILD";
+ copy.addEventListener("click",async()=>{
+  const text=`${n}\\nRuolo: ${role}\\nGadget: ${gadget}\\nStar Power: ${star}\\nGear: ${gears}\\nConsiglio: ${tip}`;
+  try{
+   if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(text);}
+   else{const area=document.createElement("textarea");area.value=text;area.style.position="fixed";area.style.opacity="0";document.body.append(area);area.select();const ok=document.execCommand("copy");area.remove();if(!ok)throw new Error("copy");}
+   copy.textContent="COPIATO ✓";
+  }catch(e){copy.textContent="Seleziona e copia il testo";const p=document.createElement("p");p.className="small";p.textContent=text;$("buildResult").append(p);}
+ });
+ $("buildResult").append(copy);
+}
+function renderBrawlers(query=""){
+ const list=$("brawlerList");list.replaceChildren();
+ const matches=brawlers.filter(b=>b[0].toLowerCase().includes(query.trim().toLowerCase()));
+ if(!matches.length){const p=document.createElement("p");p.className="small";p.textContent="Nessun Brawler trovato.";list.append(p);return;}
+ matches.forEach(b=>{
+  const button=document.createElement("button");button.type="button";button.className="brawler";
+  const name=document.createElement("b");name.textContent=b[0];const role=document.createElement("small");role.textContent=b[1];
+  button.append(name,role);button.addEventListener("click",()=>showBuild(b[0]));list.append(button);
+ });
+}
+$("buildSearch").addEventListener("input",e=>renderBrawlers(e.target.value));
+renderBrawlers();
+function fillSelect(select,options,placeholder){
+ select.replaceChildren();if(placeholder){const empty=document.createElement("option");empty.value="";empty.textContent=placeholder;select.append(empty);}
+ options.forEach(value=>{const option=document.createElement("option");option.value=value;option.textContent=value;select.append(option);});
+}
+fillSelect($("mapSelect"),maps);
+document.querySelectorAll(".enemySelect").forEach(s=>fillSelect(s,brawlers.map(b=>b[0]),"Nessuna scelta"));
+function analyzeDraft(){
+ const map=$("mapSelect").value;
+ const enemies=[1,2,3].map(n=>$("enemy"+n).value).filter(Boolean);
+ const role=$("yourRole").value;
+ if(!enemies.length){$("rankedResult").textContent="Seleziona almeno un Brawler avversario.";return;}
+ const rolePref={
+  range:["Piper","Belle","Brock","Colt","Rico"],
+  close:["Shelly","Bull","Jacky","Fang","El Primo"],
+  support:["Poco","Gene","Max","Gus","Sandy"],
+  balanced:["Belle","Max","Stu","Spike","Gene"]
+ };
+ const enemySet=new Set(enemies);
+ let candidates=rolePref[role].filter(n=>!enemySet.has(n));
+ if(candidates.length<3)candidates=brawlers.map(b=>b[0]).filter(n=>!enemySet.has(n)).slice(0,5);
+ const longRange=/Shooting Star|Hideout|Belle's Rock|Open Business/i.test(map);
+ const result=$("rankedResult");result.replaceChildren();
+ const h=document.createElement("h3");h.textContent="RISULTATO DEL DRAFT";result.append(h);
+ const p=document.createElement("p");p.textContent="Mappa: "+map;result.append(p);
+ const e=document.createElement("p");e.textContent="Pick avversari: "+enemies.join(", ");result.append(e);
+ const note=document.createElement("p");note.textContent=longRange?"Questa mappa può premiare gittata e controllo delle linee di tiro.":"Valuta controllo degli spazi, coperture e capacità di contestare l'obiettivo.";result.append(note);
+ const label=document.createElement("p");label.innerHTML="<b>Profili da considerare:</b>";result.append(label);
+ candidates.slice(0,4).forEach(n=>{const pill=document.createElement("span");pill.className="pill";pill.textContent=n;result.append(pill);});
+ const disclaimer=document.createElement("p");disclaimer.className="small";disclaimer.textContent="Suggerimenti indicativi basati su ruoli generali, non counter verificati o statistiche live. Considera anche modalità, compagni e livello dei Brawler.";result.append(disclaimer);
+}
+$("analyzeBtn").addEventListener("click",analyzeDraft);
+</script>
+</body></html>
